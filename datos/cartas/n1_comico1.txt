@@ -1,0 +1,60 @@
+id: n1_comico1
+noche: 1
+orden: 1
+hilo: comico
+plantilla: carta_maquina
+letra: maquina_tachones
+solucion: devolver aro_7
+neutral: no
+herramientas: lupa
+pistas: f_pasaje_sin_salida, f_pintura, lib_aro_7
+nombres: 
+falsa:
+largo_palabras: 125
+
+== hechos
+f_pasaje_sin_salida | Dice vivir en "el único pasaje sin salida de esta villa"
+f_pintura           | Ofrece pintura y la solapa tiene una huella con pintura azul
+
+== sobre
+frente: Sr. Alcalde / Municipalidad
+estampilla: dibujada_a_lapiz ($100)
+remitente: (ninguno)
+nota_tito: Llegó sin dirección y sin estampilla de verdad.
+
+== cuerpo
+Villa Las Golondrinas, 2 de julio de 1996.
+
+Señor Alcalde:
+
+Por tercera vez le escribo para informarle que el bache de nuestro pasaje lleva cuatro meses sin que nadie lo tape. Vivo aquí hace treinta años, en [[el único pasaje sin salida de esta villa|f_pasaje_sin_salida]], y le aseguro que lo único que a este pasaje le falta es salida, y lo único que le sobra es bache.
+
+Ayer un camión de la basura se quedó pegado y el chofer me trató de loco, siendo que yo solo le ofrecí un café.
+
+Exijo respuesta por escrito antes de que llegue el invierno. (Ya sé que es invierno. Esa es la gracia.)
+
+Atentamente,
+Un vecino indignado.
+
+P.D.: [[Si necesita pintura para señalizar el bache, tengo.|f_pintura]]
+
+== lupa
+sobre.solapa | De cerca, en la pintura azul se marcan las crestas de un pulgar. La solapa está cerrada con cinta de enmascarar. | f_pintura
+
+== vista
+sobre.solapa | Una mancha de pintura azul en la solapa, de dedo sucio. | f_pintura
+
+== uv
+
+== resultados
+acierto: Nota de Washington: "Recibí mi carta de vuelta. Me dicen que la devolvieron porque no tenía dirección. Cómo no iba a tener, si es la municipalidad. Esta vez le escribo a la Voz de la Noche, que al menos me escucha. — W.M."
+fallo1: Nota de quien la recibió: "Esto es de un pintor, mijo, se le nota a la legua. Pruebe en otra casa del pasaje."
+fallo_aro_6: Nota de Teresa: "Yo no pinto ni el gallinero, mijo. El que anda con las manos azules es el del 7."
+fallo_aro_8: Nota de Hortensia: "No es mía, mijito. Reclamos con pintura… eso es del vecino de al lado, el que le escribe al alcalde."
+fallo2: Washington nunca recibe la devolución; en la noche 2 llega una versión más corta y más enojada.
+siembra: Washington escucha la radio; Elena es la persona sensata.
+
+== ayuda
+tito: Mire bien el sobre. Los reclamones siempre dejan huellas.
+relajado: ¿Quién en el pasaje sin salida es pintor? Está en la libreta.
+tito3: El reclamón vive en Los Aromos, en el pasaje sin salida, digo yo. Y si a la municipalidad no le llega… ¿no habrá que devolvérsela?

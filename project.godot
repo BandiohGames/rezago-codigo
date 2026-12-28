@@ -1,0 +1,54 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Rezago"
+config/version="0.9.13"
+run/main_scene="res://scenes/titulo.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="bandioh games/Rezago"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/show_image=false
+config/icon="res://art/icono.png"
+config/windows_native_icon="res://art/icono.ico"
+
+[autoload]
+
+Ajustes="*res://autoload/ajustes.gd"
+Datos="*res://autoload/datos.gd"
+Juego="*res://autoload/juego.gd"
+Audio="*res://autoload/audio.gd"
+SessionLog="*res://autoload/session_log.gd"
+Guardado="*res://autoload/guardado.gd"
+Logros="*res://autoload/logros.gd"
+Presencia="*res://autoload/presencia.gd"
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://datos/i18n/en.po", "res://datos/i18n/es_ES.po", "res://datos/i18n/pt_BR.po", "res://datos/i18n/de.po", "res://datos/i18n/ru.po", "res://datos/i18n/zh_CN.po", "res://datos/i18n/ja.po", "res://datos/i18n/ko.po")
+locale/fallback="es"
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_2d=3
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)
