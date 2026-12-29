@@ -25,7 +25,7 @@ ni las cartas**, porque las cartas traen las soluciones: solo va una, como ejemp
 
 ## Cómo lo trabajé
 
-Diseñé el juego, escribí las cartas e hice la dirección de arte. Lo programé con **Claude Code** como asistente: yo decidía
+Diseñé el juego e hice la dirección de arte. Gran parte de las cartas partió de borradores de Claude, que leí, corregí y reescribí. Lo programé con **Claude Code** como asistente: yo decidía
 qué se hacía, revisaba cada cambio y lo probaba jugando. Muchos comentarios guardan esas decisiones; donde dicen «Esteban: …», es una
 corrección mía después de jugar.
 
@@ -51,7 +51,7 @@ because the letters contain the solutions: there is only one, as a sample of the
 `scenes/componentes/lente.gd` is the magnifier, which redraws the desk at a higher resolution inside the glass.
 `tests/smoke.gd` plays a whole night without opening a single screen, and `herramientas/publicar.py` tests, packages and uploads both builds.
 
-**How I worked:** I designed the game, wrote the letters and directed the art. I programmed it with **Claude Code** as an assistant: I decided
+**How I worked:** I designed the game and directed its art. Many of the letters started as drafts by Claude, which I read, corrected and rewrote. I programmed it with **Claude Code** as an assistant: I decided
 what to build, reviewed every change and tested it by playing. Many comments record those decisions (in Spanish); where they say “Esteban: …”, it is a
 correction I made after playing.
 
